@@ -11,7 +11,7 @@
 Features may only use data up to and including the close of day $t$. Any feature that touches
 day $t+1$ or later is leakage.
 
-**3. Universe and period.** SPY, daily data, [START]–[END], from the Project 1 SQLite database.
+**3. Universe and period.** SPY, daily data, 2014-01-02–2026-09-25, from the Project 1 SQLite database.
 Extension to the 7-ETF universe (SPY, QQQ, XLK, XLF, XLE, TLT, GLD) if time allows.
 
 **4. From prediction to position.** Long/flat, fixed before seeing any results:
